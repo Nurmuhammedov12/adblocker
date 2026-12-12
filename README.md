@@ -12,6 +12,10 @@ the counter and the YouTube scripts.
 
 ## Is that ethically correct? 
 
+##Easy setup 
+
+No programming needed. Takes a few minutes.
+
 ## Chrome
 0. On this GitHub page, click the green Code button, then Download ZIP.
 1. Unzip the file. Don't move the folder afterwards.
