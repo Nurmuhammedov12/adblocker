@@ -12,7 +12,7 @@ the counter and the YouTube scripts.
 
 ## Is that ethically correct? 
 
-##Easy setup 
+## Easy setup 
 
 No programming needed. Takes a few minutes.
 
