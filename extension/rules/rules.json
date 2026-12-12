@@ -1,0 +1,66 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "adform.net",
+    "adnxs.com",
+    "adservice.google.com",
+    "adservice.google.de",
+    "adsrvr.org",
+    "amazon-adsystem.com",
+    "analytics.tiktok.com",
+    "casalemedia.com",
+    "chartbeat.com",
+    "connect.facebook.net",
+    "criteo.com",
+    "criteo.net",
+    "doubleclick.net",
+    "google-analytics.com",
+    "googleadservices.com",
+    "googlesyndication.com",
+    "googletagmanager.com",
+    "googletagservices.com",
+    "hotjar.com",
+    "ioam.de",
+    "mixpanel.com",
+    "moatads.com",
+    "mouseflow.com",
+    "openx.net",
+    "outbrain.com",
+    "pubmatic.com",
+    "quantserve.com",
+    "rubiconproject.com",
+    "scorecardresearch.com",
+    "segment.io",
+    "smartadserver.com",
+    "taboola.com",
+    "yieldlab.net"
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/adsbygoogle.js"
+  }
+ },
+ {
+  "id": 3,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/pagead/js/*"
+  }
+ }
+]

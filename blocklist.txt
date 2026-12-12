@@ -1,0 +1,51 @@
+! Eigene Filterliste. Nach jeder Änderung:  python3 tools/build.py
+! und danach die Extension in chrome://extensions neu laden.
+!
+! Erlaubte Schreibweisen:
+!   example-ads.com               Domain inkl. aller Subdomains blockieren
+!   0.0.0.0 example-ads.com       hosts-Format
+!   ||example.com/ads/*           EasyList-Format
+!   ||tracker.com^$third-party    nur, wenn von fremder Seite geladen
+!   @@||example.com/ads/ok.js     Ausnahme
+!   @@||meine-seite.de^$document  auf dieser Website gar nichts blockieren
+
+! --- Werbenetzwerke ---
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||adservice.google.com^
+||adservice.google.de^
+||amazon-adsystem.com^
+||adnxs.com^
+||adsrvr.org^
+||criteo.com^
+||criteo.net^
+||taboola.com^
+||outbrain.com^
+||pubmatic.com^
+||rubiconproject.com^
+||openx.net^
+||casalemedia.com^
+||smartadserver.com^
+||adform.net^
+||yieldlab.net^
+||moatads.com^
+
+! --- Tracker & Analyse ---
+||google-analytics.com^
+||googletagmanager.com^
+||googletagservices.com^
+||connect.facebook.net^
+||analytics.tiktok.com^
+||scorecardresearch.com^
+||quantserve.com^
+||hotjar.com^
+||mouseflow.com^
+||mixpanel.com^
+||segment.io^
+||chartbeat.com^
+||ioam.de^
+
+! --- Typische Werbe-Pfade ---
+/adsbygoogle.js
+/pagead/js/*

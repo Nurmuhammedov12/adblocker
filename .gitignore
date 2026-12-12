@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Created by Chrome when loading or packing the extension
+_metadata/
+*.crx
+*.pem
+
+
+# Xcode project created by the Safari packager
+/PyBlock/
+xcuserdata/
+
+# Release archives, editors and operating system
+*.zip
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

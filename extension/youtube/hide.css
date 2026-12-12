@@ -1,0 +1,13 @@
+#masthead-ad { display: none !important; }
+#player-ads { display: none !important; }
+ytd-ad-slot-renderer { display: none !important; }
+ytd-rich-item-renderer:has(ytd-ad-slot-renderer) { display: none !important; }
+ytd-in-feed-ad-layout-renderer { display: none !important; }
+ytd-display-ad-renderer { display: none !important; }
+ytd-promoted-sparkles-web-renderer { display: none !important; }
+ytd-promoted-video-renderer { display: none !important; }
+ytd-search-pyv-renderer { display: none !important; }
+ytd-banner-promo-renderer { display: none !important; }
+ytd-reel-video-renderer:has(ytd-ad-slot-renderer) { display: none !important; }
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"] { display: none !important; }
+.ytp-ad-overlay-container { display: none !important; }
